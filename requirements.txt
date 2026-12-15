@@ -1,0 +1,5 @@
+pandas
+google-genai
+youtube-transcript-api
+pytest
+python-dotenv

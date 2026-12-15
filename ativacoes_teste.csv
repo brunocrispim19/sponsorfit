@@ -1,0 +1,7 @@
+id_ativacao,minuto_jogo,momento_partida,marca,formato,duracao_seg,audiencia_antes,audiencia_durante,audiencia_depois,interacoes_3min,transcricao_fala
+A01,1,Abertura do jogo,Casa TV (falso positivo),Fala de abertura,20,420000,425000,430000,1800,"Autoriza o árbitro! Mundial de Clubes da FIFA! Palmeiras e Toluca, ao vivo, aqui na tela da Casa TV. O tetracampeão da Libertadores enfrentando o tricampeão da CONCACAF."
+A02,9,Lance de ataque,Claro (falso positivo),Narração comum,25,432000,429000,435000,1450,"Esse tá fresco no jogo. Aí o Maurício. Se manda Andreas Pereira, que bolão para sair cara a cara. Vou conseguir, claro, jogar, ele briga muito, né?"
+A03,28,Bola parada / falta,Banco Aura,Leitura de roteiro + QR code,48,450000,412000,428000,920,"Aproveitando a pausa, conheça o Banco Aura com taxa zero, cartão sem anuidade e condições especiais. Aponte a câmera para o QR code na tela e abra sua conta."
+A04,45,Intervalo do 1º tempo,Delivery Já,Inserção de intervalo,40,460000,395000,415000,2100,Intervalo de jogo! Bateu aquela fome? Peça no Delivery Já com o cupom LIGA27 e aproveite entrega rápida enquanto o time descansa.
+A05,67,Gol / lance decisivo,Energético Raio,Resenha orgânica no lance,22,490000,518000,525000,6400,"QUE LANCE ABSURDO! Isso aqui é pura energia de Energético Raio, o chat tá pegando fogo com essa jogada!"
+A06,82,Substituição,Telecom FibraMax,Contextualizado ao jogo,24,510000,506000,512000,2750,"Vem mudança no time para acelerar o ritmo, igual conexão da Telecom FibraMax sem travar no momento decisivo."
